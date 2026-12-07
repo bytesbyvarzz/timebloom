@@ -1,0 +1,178 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #ffd6e7,
+        #d8c7ff,
+        #c5efff,
+        #ffe1c6
+    );
+
+    background-size: 300% 300%;
+    animation: gradient 10s ease infinite;
+
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+@keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    background: rgba(255,255,255,0.55);
+    backdrop-filter: blur(15px);
+    padding: 45px 25px;
+    border-radius: 30px;
+    text-align: center;
+    max-width: 750px;
+    width: 100%;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+h1 {
+    color: #8855aa;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #806b91;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #7044a5;
+    margin-bottom: 30px;
+}
+
+.countdown {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.box {
+    padding: 25px 10px;
+    border-radius: 20px;
+    color: white;
+}
+
+.days {
+    background: linear-gradient(135deg, #ff8db3, #ff639a);
+}
+
+.hours {
+    background: linear-gradient(135deg, #a88bff, #8060df);
+}
+
+.minutes {
+    background: linear-gradient(135deg, #65c9ed, #4199e0);
+}
+
+.seconds {
+    background: linear-gradient(135deg, #ffbd75, #ff9655);
+}
+
+.box span {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.box p {
+    margin-top: 8px;
+}
+
+h2 {
+    color: #8855aa;
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+footer {
+    color: #806b91;
+    margin-top: 30px;
+}
+
+@media(max-width: 550px) {
+    .countdown {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
+
+
+/* HAPPY BIRTHDAY TIMU 🌷 */
+
+.birthday-card {
+    text-align: center;
+    padding: 35px 20px;
+    margin: 30px auto;
+    max-width: 700px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #fff0f5, #ffe4ec, #fff7fa);
+    border: 1px solid #f6cbd9;
+    box-shadow: 0 10px 30px rgba(190, 110, 140, 0.15);
+    animation: birthdayFade 1.5s ease;
+}
+
+.birthday-decor {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.birthday-card h1 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    color: #bd6689;
+}
+
+.birthday-card h2 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    letter-spacing: 5px;
+    color: #a84770;
+}
+
+.birthday-card p {
+    color: #956477;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.birthday-cake {
+    font-size: 55px;
+    margin: 15px;
+    animation: cakeBounce 2s infinite;
+}
+
+.birthday-wish {
+    color: #bd6689;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+@keyframes birthdayFade {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes cakeBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
