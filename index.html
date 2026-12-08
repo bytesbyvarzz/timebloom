@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TimeBloom | Your Moments Matter</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>TimeBloom 🌷</h1>
+        <p>Every second brings you closer to something beautiful.</p>
+    </header>
+
+    <!-- COUNTDOWN CREATOR -->
+
+    <section class="card" id="editor">
+
+        <h2>Create Your Countdown ✨</h2>
+
+        <div class="form-grid">
+
+            <div class="field">
+                <label>Countdown Title</label>
+                <input type="text" id="titleInput"
+                placeholder="e.g. My Birthday">
+            </div>
+
+            <div class="field">
+                <label>Target Date & Time</label>
+                <input type="datetime-local" id="dateInput">
+            </div>
+
+            <div class="field">
+                <label>Personal Message</label>
+                <textarea id="messageInput"
+                placeholder="Write something special..."></textarea>
+            </div>
+
+            <div class="field">
+                <label>Choose a Theme</label>
+                <select id="themeInput">
+                    <option value="pink">Blossom Pink 🌸</option>
+                    <option value="lavender">Dreamy Lavender 💜</option>
+                    <option value="blue">Ocean Blue 💙</option>
+                    <option value="beige">Soft Beige 🤎</option>
+                    <option value="mint">Fresh Mint 🌿</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Choose Background Colour</label>
+                <input type="color" id="colorInput"
+                value="#fff0f5">
+            </div>
+
+            <div class="field">
+                <label>Choose Font</label>
+                <select id="fontInput">
+                    <option value="Poppins">Poppins</option>
+                    <option value="Georgia">Georgia</option>
+                    <option value="Arial">Arial</option>
+                    <option value="Trebuchet MS">Trebuchet MS</option>
+                    <option value="Playfair Display">Playfair Display</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="buttons">
+            <button id="createBtn">Create Countdown</button>
+            <button id="resetBtn" class="secondary">
+                Reset Form
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- COUNTDOWN PREVIEW -->
+
+    <section class="card" id="preview">
+
+        <h2 class="countdown-title" id="previewTitle">
+            Your Countdown ✨
+        </h2>
+
+        <div class="timer">
+
+            <div class="time-box">
+                <span id="days">00</span>
+                <small>Days</small>
+            </div>
+
+            <div class="time-box">
+                <span id="hours">00</span>
+                <small>Hours</small>
+            </div>
+
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <small>Minutes</small>
+            </div>
+
+            <div class="time-box">
+                <span id="seconds">00</span>
+                <small>Seconds</small>
+            </div>
+
+        </div>
+
+        <p class="message" id="previewMessage">
+            Your special moment is waiting 🌷
+        </p>
+
+        <div class="buttons">
+            <button id="shareBtn">Share Countdown 🔗</button>
+
+            <button id="saveSharedBtn" class="secondary" hidden>
+                Save Shared Countdown
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- SAVED COUNTDOWNS -->
+
+    <section class="card">
+
+        <h2>My Saved Countdowns 💗</h2>
+
+        <div id="savedList">
+            <p class="empty">No countdowns saved yet 🌷</p>
+        </div>
+
+    </section>
+
+
+    <footer>
+        <p>Made with love ♡ TimeBloom 2026</p>
+    </footer>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,219 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #f3e8ff, #e8f4ff);
+    color: #51445a;
+    min-height: 100vh;
+    padding: 35px 20px;
+    transition: background 0.4s;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: #bd7299;
+}
+
+header p {
+    color: #8b7892;
+    margin-top: 8px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.78);
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 12px 40px rgba(120, 80, 120, 0.10);
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: #ad7195;
+    margin-bottom: 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.field label {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ead7e6;
+    border-radius: 12px;
+    outline: none;
+    font: inherit;
+    color: #51445a;
+    background: #fffafd;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #c78eaf;
+    box-shadow: 0 0 0 3px rgba(199, 142, 175, 0.12);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 75px;
+}
+
+button {
+    border: none;
+    padding: 13px 22px;
+    border-radius: 12px;
+    background: #c88eae;
+    color: white;
+    font: inherit;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    filter: brightness(0.96);
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.secondary {
+    background: #a99acb;
+}
+
+.danger {
+    background: #cf8790;
+}
+
+.timer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    text-align: center;
+    margin: 30px 0;
+}
+
+.time-box {
+    background: #fff1f7;
+    border-radius: 18px;
+    padding: 25px 10px;
+}
+
+.time-box span {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #bd7299;
+}
+
+.time-box small {
+    color: #917a91;
+}
+
+.countdown-title {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: #ad7195;
+}
+
+.message {
+    text-align: center;
+    color: #8d7794;
+    margin-top: 15px;
+}
+
+.theme-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.theme {
+    width: 38px;
+    height: 38px;
+    border: 3px solid white;
+    outline: 1px solid #ddd;
+    border-radius: 50%;
+    padding: 0;
+}
+
+.saved-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: #fff8fc;
+    border-radius: 15px;
+    margin-top: 12px;
+}
+
+.saved-item button {
+    padding: 8px 12px;
+}
+
+.empty {
+    text-align: center;
+    color: #a18ca2;
+    padding: 20px;
+}
+
+@media(max-width: 650px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .timer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .time-box span {
+        font-size: 2rem;
+    }
+
+    header h1 {
+        font-size: 2.3rem;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
